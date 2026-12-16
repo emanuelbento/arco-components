@@ -6,7 +6,7 @@
 (() => {
   gsap.registerPlugin(Draggable, InertiaPlugin, CustomEase);
 
-  CustomEase.create("arco-signature", "0.625, 0.05, 0, 1");
+  CustomEase.create("arco-signature", "0.3, 0, 0, 1.06");
   CustomEase.create("arco-reveal", "0.16, 1, 0.3, 1");
   CustomEase.create("arco-exit", "0.7, 0, 0.84, 0");
 

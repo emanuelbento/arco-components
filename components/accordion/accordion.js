@@ -6,7 +6,7 @@
 (() => {
   gsap.registerPlugin(Flip, SplitText, CustomEase);
 
-  CustomEase.create("arco-signature", "0.625, 0.05, 0, 1");
+  CustomEase.create("arco-signature", "0.3, 0, 0, 1.06");
   CustomEase.create("arco-smooth", "0.76, 0, 0.24, 1");
   CustomEase.create("arco-snappy", "0.16, 1, 0.3, 1");
   CustomEase.create("arco-reveal", "0.16, 1, 0.3, 1");
