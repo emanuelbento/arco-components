@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+### Changed
+- New signature curve, Land: a soft start that lands with a small overshoot (about 1.5%) and settles. `arco-signature` is now `0.3, 0, 0, 1.06` in Accordion, Arc Menu and Cylinder Stack. It is a plain cubic-bezier, so the same curve works in CSS as `cubic-bezier(0.3, 0, 0, 1.06)`. The name stays, so code that asks for `arco-signature` needs no change.
+
 ## 2.1.0 (2026-10-22)
 
 ### Fixed
